@@ -67,7 +67,7 @@ Each rule needs `warn`, `error` or both. Counts are per folder and per rule, for
 
 ```yaml
 - uses: actions/checkout@v4
-- uses: tupe12334/foldercheck@main
+- uses: tupe12334/foldercheck@v0.1.0
   with:
     args: --max 10 --pattern "**/*.rs" # optional, default: foldercheck.yml
 ```
@@ -84,7 +84,7 @@ foldercheck
 ```yaml
 repos:
   - repo: https://github.com/tupe12334/foldercheck
-    rev: main
+    rev: v0.1.0
     hooks:
       - id: foldercheck
 ```
