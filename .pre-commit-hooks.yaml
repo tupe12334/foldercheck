@@ -1,0 +1,6 @@
+- id: foldercheck
+  name: foldercheck
+  description: Fail when a folder holds too many files
+  entry: foldercheck
+  language: rust
+  pass_filenames: false

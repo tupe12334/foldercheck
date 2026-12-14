@@ -1,0 +1,11 @@
+# foldercheck config. The first rule that matches a file owns it.
+# Each rule counts the matching files directly inside each folder.
+rules:
+  - pattern: "**/*.rs"
+    warn: 7
+    error: 10
+    message: "Group related files in a sub-folder"
+  - pattern: "**/*"
+    error: 12
+exclude:
+  - "target/**"

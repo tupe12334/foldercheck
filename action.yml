@@ -1,0 +1,21 @@
+name: foldercheck
+description: Fail when a folder holds too many files
+branding:
+  icon: folder
+  color: blue
+inputs:
+  path:
+    description: Folder to check
+    default: "."
+  args:
+    description: Extra foldercheck arguments, for example `--max 10 --pattern "**/*.rs"`
+    default: ""
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        REF: ${{ github.action_ref }}
+      run: cargo install --locked --git https://github.com/tupe12334/foldercheck --rev "${REF:-main}" foldercheck
+    - shell: bash
+      run: foldercheck "${{ inputs.path }}" ${{ inputs.args }}
