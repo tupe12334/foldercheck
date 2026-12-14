@@ -14,8 +14,6 @@ runs:
   using: composite
   steps:
     - shell: bash
-      env:
-        REF: ${{ github.action_ref }}
-      run: cargo install --locked --git https://github.com/tupe12334/foldercheck --rev "${REF:-main}" foldercheck
+      run: cargo install --locked --path "${{ github.action_path }}"
     - shell: bash
       run: foldercheck "${{ inputs.path }}" ${{ inputs.args }}
