@@ -1,6 +1,6 @@
 [package]
 name = "foldercheck"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.85"
 description = "Fail CI when a folder holds too many files: keep folders small and code colocated"
