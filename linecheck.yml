@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/tupe12334/linecheck/main/schema/linecheck.schema.json
+# Per-file line limits. The first rule that matches a file owns it.
+rules:
+  - pattern: "**/*.rs"
+    warn: 200
+    error: 400
+    error_message: "Split this file by responsibility"
+  - pattern: "**/*"
+    warn: 200
+    error: 400
+exclude:
+  - "target/**"
+  - "Cargo.lock"
